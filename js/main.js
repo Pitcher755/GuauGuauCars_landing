@@ -309,7 +309,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // ── Formulario ──────────────────────────────────────────────
   const FIREBASE_FUNCTION_URL =
-    'https://us-central1-guauguaucars-app-prod.cloudfunctions.net/submitBetaLead';
+    'https://europe-west1-guauguaucars-app-prod.cloudfunctions.net/submitBetaLead';
 
   const form  = document.getElementById('lead-form');
   const toast = document.getElementById('toast');
